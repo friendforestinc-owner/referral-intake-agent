@@ -1,0 +1,47 @@
+{
+  "packet_id": "P08",
+  "received_date": "2026-12-10",
+  "referral": {
+    "date": "2026-12-09",
+    "urgency": "routine",
+    "specialty": "Urology",
+    "reason": "Rising PSA (4.1 -> 6.8 ng/mL over 12 months). Urology evaluation, consider biopsy.",
+    "icd10": [
+      "R97.20"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Michael Grant, MD",
+    "npi": "2704332594",
+    "practice": "Tri-Valley Primary Care",
+    "phone": "925-555-0171",
+    "fax": "925-555-0172"
+  },
+  "patient": {
+    "first_name": "George",
+    "last_name": "Okafor",
+    "dob": "1947-08-08",
+    "sex": "M",
+    "phone": "925-555-1994",
+    "address": "4334 Maple Ave",
+    "city": "Pleasanton",
+    "zip": "94566",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "original_medicare",
+    "plan_name": "Original Medicare (Part A & B)",
+    "member_id": null,
+    "mbi": "3R32-OK6-AU75",
+    "medi_cal_cin": null,
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "NEEDS_INFO",
+    "reasons": [
+      "MBI_INVALID"
+    ]
+  }
+}

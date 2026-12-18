@@ -1,0 +1,68 @@
+{
+  "packet_id": "P20",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-15",
+      "urgency": "routine",
+      "specialty": "Podiatry",
+      "reason": "Diabetic foot ulcer, left heel, Wagner grade 1. Wound care and podiatry.",
+      "icd10": [
+        "E11.621",
+        "L97.421"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Linda Chou, DO",
+      "npi": "1736584842",
+      "practice": "East Bay Internal Medicine",
+      "phone": "510-555-0164",
+      "fax": "510-555-0165"
+    },
+    "patient": {
+      "first_name": "Jose",
+      "last_name": "CASTILLO",
+      "dob": "1950-04-17",
+      "sex": "M",
+      "phone": "510-555-1614",
+      "address": "512 Foothill Blvd",
+      "city": "Hayward",
+      "zip": "94544",
+      "preferred_language": "Spanish"
+    },
+    "insurance": {
+      "coverage_type": "medi_medi",
+      "plan_name": "Bayside Medi-Medi Plan (HMO D-SNP)",
+      "member_id": "P770623042",
+      "mbi": "6PU0-R92-FY28",
+      "medi_cal_cin": "80690258T",
+      "auth_number": "BMWM-5502817"
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Referral date appears twice on the form and matches; the Medicare MBI may be an O/0 ambiguity but is transcribed as printed."
+  },
+  "drafts": [
+    {
+      "kind": "sms_to_patient",
+      "language": "Spanish",
+      "text": "Jose Castillo, recibimos su referencia de Podiatry y lo llamaremos dentro de 2 días hábiles para programar. Si desea, puede responder con horarios convenientes para llamarle. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.32,
+    "rules": 0.0,
+    "draft": 1.07,
+    "total": 3.58
+  },
+  "tokens": {
+    "input": 3661,
+    "output": 346
+  }
+}

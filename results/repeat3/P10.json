@@ -1,0 +1,73 @@
+{
+  "packet_id": "P10",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "SIGNATURE_MISSING",
+      "message": "Referral is not signed by the referring provider.",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please re-send the referral signed by the referring provider."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-10",
+      "urgency": "routine",
+      "specialty": "ENT",
+      "reason": "Unilateral hearing loss, left ear; 2 months; with tinnitus. Audiology and ENT evaluation.",
+      "icd10": [
+        "H91.92",
+        "H93.12"
+      ],
+      "signature_present": false
+    },
+    "referring_provider": {
+      "name": "Dr. Linda Chou, DO",
+      "npi": "1736584842",
+      "practice": "East Bay Internal Medicine",
+      "phone": "510-555-0164",
+      "fax": "510-555-0165"
+    },
+    "patient": {
+      "first_name": "Marcus",
+      "last_name": "LEE",
+      "dob": "1985-12-19",
+      "sex": "M",
+      "phone": "510-555-1294",
+      "address": "3991 Mission Way",
+      "city": "Castro Valley",
+      "zip": "94546",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "commercial_ppo",
+      "plan_name": "Summit Commercial PPO",
+      "member_id": "G039249886",
+      "mbi": null,
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Faxed synthetic demo referral; provider signature line is blank."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Dear East Bay Internal Medicine (Dr. Linda Chou, DO),\n\nRegarding the ENT referral for Marcus LEE, DOB 1985-12-19, please help with the following open item in one reply:\n\n1. Referral is not signed by the referring provider.\n\nThank you,\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.4,
+    "rules": 0.0,
+    "draft": 1.25,
+    "total": 3.83
+  },
+  "tokens": {
+    "input": 3586,
+    "output": 327
+  },
+  "rule_notes": []
+}

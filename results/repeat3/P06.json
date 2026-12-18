@@ -1,0 +1,73 @@
+{
+  "packet_id": "P06",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_AUTH",
+  "queue_label": "Get authorization",
+  "findings": [
+    {
+      "code": "AUTH_REQUIRED",
+      "message": "Alameda Community Health Plan (Medi-Cal) requires a referral/authorization before the specialist visit; none attached. Request it from the plan or PCP before scheduling.",
+      "owner": "auth coordinator",
+      "queue": "NEEDS_AUTH",
+      "ask": "Alameda Community Health Plan (Medi-Cal) requires a referral/authorization for this specialist visit. Please submit it to the plan and fax us the authorization number."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-07",
+      "urgency": "routine",
+      "specialty": "ENT",
+      "reason": "Chronic sinusitis, 4 antibiotic treatments this year, nasal obstruction. Evaluation by otorhinolaryngology.",
+      "icd10": [
+        "J32.9",
+        "J34.89"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Ahmed Rahman, MD",
+      "npi": "2628295448",
+      "practice": "Fremont Community Health Center",
+      "phone": "510-555-0118",
+      "fax": "510-555-0119"
+    },
+    "patient": {
+      "first_name": "Rosa",
+      "last_name": "HERNANDEZ",
+      "dob": "1979-02-14",
+      "sex": "F",
+      "phone": "510-555-1440",
+      "address": "9610 Oak Blvd",
+      "city": "Fremont",
+      "zip": "94536",
+      "preferred_language": "Spanish"
+    },
+    "insurance": {
+      "coverage_type": "medi_cal_mc",
+      "plan_name": "Alameda Community Health Plan (Medi-Cal)",
+      "member_id": null,
+      "mbi": null,
+      "medi_cal_cin": "26408082H",
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Spanish-language referral form with no member ID or authorization number filled in."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Fremont Community Health Center (Dr. Ahmed Rahman, MD): Regarding the ENT referral for Rosa HERNANDEZ, DOB 1979-02-14, please provide the following open item in one reply:\n\n1. Alameda Community Health Plan (Medi-Cal) requires a referral/authorization before the specialist visit; none attached. Request it from the plan or PCP before scheduling.\n\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.25,
+    "rules": 0.001,
+    "draft": 1.17,
+    "total": 3.59
+  },
+  "tokens": {
+    "input": 3612,
+    "output": 368
+  },
+  "rule_notes": []
+}

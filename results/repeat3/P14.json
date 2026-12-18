@@ -1,0 +1,68 @@
+{
+  "packet_id": "P14",
+  "model": "gpt-5.4-mini",
+  "queue": "HUMAN_REVIEW",
+  "queue_label": "Human review",
+  "findings": [
+    {
+      "code": "MEDICARE_UNDER_65",
+      "message": "Patient is 52 with Medicare coverage - confirm the basis (disability/ESRD) and active entitlement in the eligibility system.",
+      "owner": "intake staff",
+      "queue": "HUMAN_REVIEW",
+      "ask": null
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-12",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Dilated cardiomyopathy, EF 30%, on GDMT. Establish care with cardiology.",
+      "icd10": [
+        "I42.0"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Linda Chou, DO",
+      "npi": "1736584842",
+      "practice": "East Bay Internal Medicine",
+      "phone": "510-555-0164",
+      "fax": "510-555-0165"
+    },
+    "patient": {
+      "first_name": "Darnell",
+      "last_name": "WOODS",
+      "dob": "1974-03-15",
+      "sex": "M",
+      "phone": "510-555-1986",
+      "address": "6047 Foothill Ave",
+      "city": "San Leandro",
+      "zip": "94577",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "7JG6-JV2-PV67",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "The form is marked as synthetic demo data."
+  },
+  "draft": null,
+  "timing_s": {
+    "extract": 2.01,
+    "rules": 0.0009,
+    "draft": 0.0,
+    "total": 2.2
+  },
+  "tokens": {
+    "input": 3438,
+    "output": 256
+  },
+  "rule_notes": []
+}

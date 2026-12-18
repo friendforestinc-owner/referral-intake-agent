@@ -1,0 +1,48 @@
+{
+  "packet_id": "P06",
+  "received_date": "2026-12-09",
+  "referral": {
+    "date": "2026-12-07",
+    "urgency": "routine",
+    "specialty": "ENT",
+    "reason": "Chronic sinusitis, 4 courses of antibiotics this year, nasal obstruction. ENT evaluation.",
+    "icd10": [
+      "J32.9",
+      "J34.89"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Ahmed Rahman, MD",
+    "npi": "2628295448",
+    "practice": "Fremont Community Health Center",
+    "phone": "510-555-0118",
+    "fax": "510-555-0119"
+  },
+  "patient": {
+    "first_name": "Rosa",
+    "last_name": "Hernandez",
+    "dob": "1979-02-14",
+    "sex": "F",
+    "phone": "510-555-1440",
+    "address": "9610 Oak Blvd",
+    "city": "Fremont",
+    "zip": "94536",
+    "preferred_language": "Spanish"
+  },
+  "insurance": {
+    "coverage_type": "medi_cal_mc",
+    "plan_name": "Alameda Community Health Plan (Medi-Cal)",
+    "member_id": null,
+    "mbi": null,
+    "medi_cal_cin": "26408082H",
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "NEEDS_AUTH",
+    "reasons": [
+      "AUTH_REQUIRED"
+    ]
+  }
+}

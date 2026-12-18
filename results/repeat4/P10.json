@@ -1,0 +1,82 @@
+{
+  "packet_id": "P10",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "SIGNATURE_MISSING",
+      "message": "Referral is not signed by the referring provider.",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please re-send the referral signed by the referring provider."
+    }
+  ],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-10",
+      "urgency": "routine",
+      "specialty": "ENT",
+      "reason": "Unilateral hearing loss, left ear; 2 months, with tinnitus. Audiology and ENT evaluation.",
+      "icd10": [
+        "H91.92",
+        "H93.12"
+      ],
+      "signature_present": false
+    },
+    "referring_provider": {
+      "name": "Dr. Linda Chou, DO",
+      "npi": "1736584842",
+      "practice": "East Bay Internal Medicine",
+      "phone": "510-555-0164",
+      "fax": "510-555-0165"
+    },
+    "patient": {
+      "first_name": "Marcus",
+      "last_name": "LEE",
+      "dob": "1985-12-19",
+      "sex": "M",
+      "phone": "510-555-1294",
+      "address": "3991 Mission Way",
+      "city": "Castro Valley",
+      "zip": "94546",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "commercial_ppo",
+      "plan_name": "Summit Commercial PPO",
+      "member_id": "G039249886",
+      "mbi": null,
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Referral date also appears again at the bottom of the form as 12/10/2026."
+  },
+  "drafts": [
+    {
+      "kind": "fax_to_referring_office",
+      "language": "English",
+      "text": "TO: East Bay Internal Medicine, Dr. Linda Chou, DO | fax 510-555-0165\nRE: ENT referral for Marcus Lee, DOB 1985-12-19\n\nWe need the following before we can schedule this patient:\n\n1. Please re-send the referral signed by the referring provider.\n\nPlease send everything in one reply. Thank you.\n\nIntake team, Diablo Valley Specialty Group | fax 925-555-0100",
+      "source": "template"
+    },
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "Marcus Lee, we received your ENT referral. We’ve asked your doctor’s office for a few details, and we’ll call to schedule as soon as that’s done. No action needed from you. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.39,
+    "rules": 0.001,
+    "draft": 0.82,
+    "total": 3.37
+  },
+  "tokens": {
+    "input": 3667,
+    "output": 306
+  }
+}

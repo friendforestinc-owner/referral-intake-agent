@@ -1,0 +1,48 @@
+{
+  "packet_id": "P07",
+  "received_date": "2026-12-10",
+  "referral": {
+    "date": "2026-12-09",
+    "urgency": "routine",
+    "specialty": "Cardiology",
+    "reason": "Palpitations and a 2/6 systolic murmur, new. Echo and cardiology consult requested.",
+    "icd10": [
+      "R00.2",
+      "R01.1"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Teresa Vargas, MD",
+    "npi": "1783037790",
+    "practice": "Mission Street Medical Clinic",
+    "phone": "415-555-0126",
+    "fax": "415-555-0127"
+  },
+  "patient": {
+    "first_name": "Eleanor",
+    "last_name": "Price",
+    "dob": "1950-01-27",
+    "sex": "F",
+    "phone": "925-555-1157",
+    "address": "7677 Mission Blvd",
+    "city": "San Francisco",
+    "zip": "94110",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "original_medicare",
+    "plan_name": "Original Medicare (Part A & B)",
+    "member_id": null,
+    "mbi": "9EC8-E63-NP83",
+    "medi_cal_cin": null,
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "NEEDS_INFO",
+    "reasons": [
+      "NPI_INVALID"
+    ]
+  }
+}

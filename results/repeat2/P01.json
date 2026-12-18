@@ -1,0 +1,65 @@
+{
+  "packet_id": "P01",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-04",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Exertional chest tightness x 3 weeks; abnormal ECG (nonspecific ST changes). Please evaluate for stress testing.",
+      "icd10": [
+        "R07.89",
+        "R94.31"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Susan Park, MD",
+      "npi": "1956046209",
+      "practice": "Bayview Family Medicine",
+      "phone": "510-555-0142",
+      "fax": "510-555-0143"
+    },
+    "patient": {
+      "first_name": "Walter",
+      "last_name": "Kim",
+      "dob": "1949-03-11",
+      "sex": "M",
+      "phone": "415-555-1815",
+      "address": "3969 Grand St",
+      "city": "Oakland",
+      "zip": "94611",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "6C91-P87-QV84",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Insurance card copy confirms the Medicare number; document appears to be synthetic demo data."
+  },
+  "draft": {
+    "kind": "sms_to_patient",
+    "language": "English",
+    "text": "Hi Walter Kim, we received your Cardiology referral and will call within 2 business days to schedule. You may reply with good times for us to call. Intake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.6,
+    "rules": 0.001,
+    "draft": 1.03,
+    "total": 4.02
+  },
+  "tokens": {
+    "input": 6057,
+    "output": 318
+  },
+  "rule_notes": []
+}

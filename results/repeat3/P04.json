@@ -1,0 +1,73 @@
+{
+  "packet_id": "P04",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_AUTH",
+  "queue_label": "Get authorization",
+  "findings": [
+    {
+      "code": "AUTH_REQUIRED",
+      "message": "Bayside Medi-Medi Plan (HMO D-SNP) requires a referral/authorization before the specialist visit; none attached. Request it from the plan or PCP before scheduling.",
+      "owner": "auth coordinator",
+      "queue": "NEEDS_AUTH",
+      "ask": "Bayside Medi-Medi Plan (HMO D-SNP) requires a referral/authorization for this specialist visit. Please submit it to the plan and fax us the authorization number."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-06",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Lower extremity edema, shortness of breath after activity, elevated BNP. Please evaluate for heart failure.",
+      "icd10": [
+        "R60.0",
+        "R06.09"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Ahmed Rahman, MD",
+      "npi": "2628295448",
+      "practice": "Fremont Community Health Center",
+      "phone": "510-555-0118",
+      "fax": "510-555-0119"
+    },
+    "patient": {
+      "first_name": "Mei",
+      "last_name": "ZHAO",
+      "dob": "1944-05-18",
+      "sex": "F",
+      "phone": "925-555-1265",
+      "address": "5898 Grand Ave",
+      "city": "Fremont",
+      "zip": "94538",
+      "preferred_language": "Chinese (Mandarin)"
+    },
+    "insurance": {
+      "coverage_type": "medi_medi",
+      "plan_name": "Bayside Medi-Medi Plan (HMO D-SNP)",
+      "member_id": "B411164818",
+      "mbi": "2UR7-QM4-XM92",
+      "medi_cal_cin": "73419184F",
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Insurance card copy confirms the member ID, Medicare number, and Medi-Cal CIN."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Fremont Community Health Center (Dr. Ahmed Rahman, MD), regarding the Cardiology referral for Mei ZHAO, DOB 1944-05-18: Please provide the following open item in one reply:\n\n1. Bayside Medi-Medi Plan (HMO D-SNP) requires a referral/authorization before the specialist visit; none attached. Request it from the plan or PCP before scheduling.\n\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.87,
+    "rules": 0.001,
+    "draft": 1.12,
+    "total": 4.39
+  },
+  "tokens": {
+    "input": 6112,
+    "output": 388
+  },
+  "rule_notes": []
+}

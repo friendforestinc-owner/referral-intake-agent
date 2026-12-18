@@ -1,0 +1,68 @@
+{
+  "packet_id": "P02",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-03",
+      "urgency": "routine",
+      "specialty": "Urology",
+      "reason": "Recurrent UTIs (4 in past 12 months) despite prophylaxis. Request urology consult.",
+      "icd10": [
+        "N39.0",
+        "Z87.440"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Michael Grant, MD",
+      "npi": "2704332594",
+      "practice": "Tri-Valley Primary Care",
+      "phone": "925-555-0171",
+      "fax": "925-555-0172"
+    },
+    "patient": {
+      "first_name": "Dolores",
+      "last_name": "RAMIREZ",
+      "dob": "1951-07-22",
+      "sex": "F",
+      "phone": "510-555-1437",
+      "address": "6722 Foothill Way",
+      "city": "Livermore",
+      "zip": "94550",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "ma_ppo",
+      "plan_name": "Pacific Gold Medicare (PPO)",
+      "member_id": "S071985968",
+      "mbi": "2WJ0-ET3-WW14",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Referral form and signed provider name both indicate Dr. Michael Grant; referral date appears twice and matches."
+  },
+  "drafts": [
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "Hi Dolores Ramirez, we received your Urology referral and will call within 2 business days to schedule. You can reply with good times for us to call. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.43,
+    "rules": 0.002,
+    "draft": 0.9,
+    "total": 3.6
+  },
+  "tokens": {
+    "input": 3659,
+    "output": 316
+  }
+}

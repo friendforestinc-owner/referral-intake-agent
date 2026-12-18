@@ -1,0 +1,47 @@
+{
+  "packet_id": "P11",
+  "received_date": "2026-12-14",
+  "referral": {
+    "date": "2026-12-11",
+    "urgency": "routine",
+    "specialty": "Podiatry",
+    "reason": "Painful ingrown toenail, right great toe, recurrent. Podiatry evaluation.",
+    "icd10": [
+      "L60.0"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Ahmed Rahman, MD",
+    "npi": "2628295448",
+    "practice": "Fremont Community Health Center",
+    "phone": "510-555-0118",
+    "fax": "510-555-0119"
+  },
+  "patient": {
+    "first_name": "Wing",
+    "last_name": "Chan",
+    "dob": null,
+    "sex": "M",
+    "phone": "510-555-1855",
+    "address": "9158 Foothill Way",
+    "city": "Union City",
+    "zip": "94587",
+    "preferred_language": "Chinese (Cantonese)"
+  },
+  "insurance": {
+    "coverage_type": "original_medicare",
+    "plan_name": "Original Medicare (Part A & B)",
+    "member_id": null,
+    "mbi": "3UJ4-QG0-JC03",
+    "medi_cal_cin": null,
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "NEEDS_INFO",
+    "reasons": [
+      "MISSING_FIELD:patient.dob"
+    ]
+  }
+}

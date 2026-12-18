@@ -1,0 +1,40 @@
+{
+  "_about": "Screening thresholds used by agent/rules.py. Screening only - not an eligibility determination. Checked 2026-12-17; re-verify each January.",
+  "referral_valid_days": 90,
+  "auth_required_coverage": ["ma_hmo", "medi_cal_mc", "medi_medi", "commercial_hmo"],
+  "medicare_coverage": ["original_medicare", "ma_hmo", "ma_ppo", "medi_medi"],
+  "member_id_coverage": ["ma_hmo", "ma_ppo", "medi_medi", "covered_ca", "commercial_ppo", "commercial_hmo"],
+  "cin_coverage": ["medi_cal_mc", "medi_medi"],
+  "hhs_poverty_guidelines_2026": {
+    "by_size": {"1": 15960, "2": 21640, "3": 27320, "4": 33000, "5": 38680, "6": 44360, "7": 50040, "8": 55720},
+    "each_additional": 5680,
+    "source": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines (FR 2026-00755, Jan 15 2026)"
+  },
+  "medi_cal_magi_adult_138_monthly_2026": {
+    "by_size": {"1": 1836, "2": 2490, "3": 3143, "4": 3795, "5": 4450, "6": 5102, "7": 5756, "8": 6409},
+    "note": "133% FPL + 5% MAGI disregard, each rounded up (DHCS method). Sizes 6-7 computed with that method.",
+    "source": "DHCS ACWDL 26-01 Enclosure 1 (MAGI limits effective Jan 1 2026)"
+  },
+  "covered_ca_2027": {
+    "fpl_year_used": 2026,
+    "premium_tax_credit_max_fpl_pct": 400,
+    "applicable_pct_bands": [
+      {"from": 0, "to": 133, "pct": "2.15"},
+      {"from": 133, "to": 150, "pct": "3.23-4.30"},
+      {"from": 150, "to": 200, "pct": "4.30-6.78"},
+      {"from": 200, "to": 250, "pct": "6.78-8.66"},
+      {"from": 250, "to": 300, "pct": "8.66-10.22"},
+      {"from": 300, "to": 400, "pct": "10.22"}
+    ],
+    "state_premium_subsidy_max_fpl_pct": 200,
+    "sources": [
+      "IRS Rev. Proc. 2026-26 (2027 applicable percentages)",
+      "Covered California 2027 Premium Subsidy Program Design (state subsidy up to 200% FPL)",
+      "Enhanced federal subsidies expired 12/31/2025; no extension enacted as of 2026-12-17"
+    ]
+  },
+  "caveats": [
+    "Since 1/1/2026, adults 19+ with unsatisfactory immigration status cannot newly enroll in full-scope Medi-Cal (restricted scope remains). The enrollment specialist confirms status; this tool never asks for it.",
+    "Medicare under age 65 is possible (disability or ESRD) - route to a person to verify the basis in the eligibility system."
+  ]
+}

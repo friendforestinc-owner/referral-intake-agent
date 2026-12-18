@@ -1,0 +1,81 @@
+{
+  "packet_id": "P11",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "MISSING_FIELD:patient.dob",
+      "message": "Missing patient date of birth.",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please send the patient date of birth."
+    }
+  ],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-11",
+      "urgency": "routine",
+      "specialty": "Podiatry",
+      "reason": "Right big toe nail deformity, pain. Please evaluate.",
+      "icd10": [
+        "L60.0"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Ahmed Rahman, MD",
+      "npi": "2628295448",
+      "practice": "Fremont Community Health Center",
+      "phone": "510-555-0118",
+      "fax": "510-555-0119"
+    },
+    "patient": {
+      "first_name": "Wing",
+      "last_name": "CHAN",
+      "dob": null,
+      "sex": "M",
+      "phone": "510-555-1855",
+      "address": "9158 Foothill Way",
+      "city": "Union City",
+      "zip": "94587",
+      "preferred_language": "Chinese (Cantonese)"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "3UJ4-QG0-JC03",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Referral is a Chinese-language form with English specialty and insurance entries; no DOB or member ID is filled in."
+  },
+  "drafts": [
+    {
+      "kind": "fax_to_referring_office",
+      "language": "English",
+      "text": "TO: Fremont Community Health Center, Dr. Ahmed Rahman, MD | fax 510-555-0119\nRE: Podiatry referral for Wing Chan, DOB not provided\n\nWe need the following before we can schedule this patient:\n\n1. Please send the patient date of birth.\n\nPlease send everything in one reply. Thank you.\n\nIntake team, Diablo Valley Specialty Group | fax 925-555-0100",
+      "source": "template"
+    },
+    {
+      "kind": "sms_to_patient",
+      "language": "Chinese (Cantonese)",
+      "text": "Wing Chan，我哋已收到足科轉介，亦已向你醫生診所索取少少資料。資料齊備後，我哋會盡快致電安排。你而家唔需要做任何事。- Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.64,
+    "rules": 0.0,
+    "draft": 1.03,
+    "total": 3.82
+  },
+  "tokens": {
+    "input": 3675,
+    "output": 322
+  }
+}

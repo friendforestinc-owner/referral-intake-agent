@@ -1,0 +1,81 @@
+{
+  "packet_id": "P08",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "MBI_INVALID",
+      "message": "Medicare ID 3R32-OK6-AU75 is not a valid MBI format (MBIs never use S, L, O, I, B or Z).",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please confirm the patient's Medicare number. 3R32-OK6-AU75 is not a valid Medicare ID format; a copy of the Medicare card is ideal."
+    }
+  ],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-09",
+      "urgency": "routine",
+      "specialty": "Urology",
+      "reason": "Rising PSA (4.1 -> 6.8 ng/mL over 12 months). Urology evaluation, consider biopsy.",
+      "icd10": [
+        "R97.20"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Michael Grant, MD",
+      "npi": "2704332594",
+      "practice": "Tri-Valley Primary Care",
+      "phone": "925-555-0171",
+      "fax": "925-555-0172"
+    },
+    "patient": {
+      "first_name": "George",
+      "last_name": "Okafor",
+      "dob": "1947-08-08",
+      "sex": "M",
+      "phone": "925-555-1994",
+      "address": "4334 Maple Ave",
+      "city": "Pleasanton",
+      "zip": "94566",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "3R32-OK6-AU75",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Insurance card copy confirms the Medicare number as printed on the referral."
+  },
+  "drafts": [
+    {
+      "kind": "fax_to_referring_office",
+      "language": "English",
+      "text": "TO: Tri-Valley Primary Care, Dr. Michael Grant, MD | fax 925-555-0172\nRE: Urology referral for George Okafor, DOB 1947-08-08\n\nWe need the following before we can schedule this patient:\n\n1. Please confirm the patient's Medicare number. 3R32-OK6-AU75 is not a valid Medicare ID format; a copy of the Medicare card is ideal.\n\nPlease send everything in one reply. Thank you.\n\nIntake team, Diablo Valley Specialty Group | fax 925-555-0100",
+      "source": "template"
+    },
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "George Okafor, we received your Urology referral. We’ve asked your doctor’s office for a few details. We’ll call you to schedule as soon as that’s done. No action needed from you. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.56,
+    "rules": 0.0011,
+    "draft": 0.91,
+    "total": 3.76
+  },
+  "tokens": {
+    "input": 6167,
+    "output": 316
+  }
+}

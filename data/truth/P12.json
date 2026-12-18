@@ -1,0 +1,51 @@
+{
+  "packet_id": "P12",
+  "received_date": "2026-12-14",
+  "referral": {
+    "date": "2026-12-12",
+    "urgency": "routine",
+    "specialty": "Cardiology",
+    "reason": "Syncope episode at work, no prior cardiac history. ECG shows first-degree AV block.",
+    "icd10": [
+      "R55",
+      "I44.0"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Susan Park, MD",
+    "npi": "1956046209",
+    "practice": "Bayview Family Medicine",
+    "phone": "510-555-0142",
+    "fax": "510-555-0143"
+  },
+  "patient": {
+    "first_name": "Luis",
+    "last_name": "Morales",
+    "dob": "1975-06-09",
+    "sex": "M",
+    "phone": "415-555-1022",
+    "address": "4330 Grand Ave",
+    "city": "Oakland",
+    "zip": "94601",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "uninsured",
+    "plan_name": "None / self-pay",
+    "member_id": null,
+    "mbi": null,
+    "medi_cal_cin": null,
+    "auth_number": null
+  },
+  "household": {
+    "size": 1,
+    "monthly_income": 1450
+  },
+  "expected": {
+    "status": "COVERAGE_ASSIST",
+    "reasons": [
+      "COVERAGE_SCREEN_MEDI_CAL"
+    ]
+  }
+}

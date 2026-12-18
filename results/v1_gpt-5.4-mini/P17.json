@@ -1,0 +1,70 @@
+{
+  "packet_id": "P17",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "MISSING_FIELD:icd10",
+      "message": "No ICD-10 diagnosis code on the referral.",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please send the ICD-10 diagnosis code(s) for this referral."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-15",
+      "urgency": "routine",
+      "specialty": "ENT",
+      "reason": "Hoarseness for 6 weeks, smoker. Request laryngoscopy evaluation.",
+      "icd10": [],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Ahmed Rahman, MD",
+      "npi": "2628295448",
+      "practice": "Fremont Community Health Center",
+      "phone": "510-555-0118",
+      "fax": "510-555-0119"
+    },
+    "patient": {
+      "first_name": "Jian",
+      "last_name": "LIU",
+      "dob": "1958-07-07",
+      "sex": "M",
+      "phone": "510-555-1410",
+      "address": "8242 Foothill Blvd, Fremont, CA 94539",
+      "city": null,
+      "zip": null,
+      "preferred_language": "Chinese (Mandarin)"
+    },
+    "insurance": {
+      "coverage_type": "medi_cal_mc",
+      "plan_name": "Alameda Community Health Plan (Medi-Cal)",
+      "member_id": null,
+      "mbi": null,
+      "medi_cal_cin": "06120734J",
+      "auth_number": "ACH-2026-120933"
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Printed date appears as 12/15/2026; top fax header shows 12/16/2026 transmission date."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Fremont Community Health Center (Dr. Ahmed Rahman, MD): Regarding the ENT referral for Jian LIU, DOB 1958-07-07, please provide the following open item in one reply:\n1. No ICD-10 diagnosis code on the referral.\n\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 3.36,
+    "rules": 0.0,
+    "draft": 1.09,
+    "total": 4.61
+  },
+  "tokens": {
+    "input": 3486,
+    "output": 351
+  },
+  "rule_notes": []
+}

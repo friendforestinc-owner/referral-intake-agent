@@ -1,0 +1,46 @@
+{
+  "packet_id": "P02",
+  "received_date": "2026-12-07",
+  "referral": {
+    "date": "2026-12-03",
+    "urgency": "routine",
+    "specialty": "Urology",
+    "reason": "Recurrent UTIs (4 in past 12 months) despite prophylaxis. Request urology consult.",
+    "icd10": [
+      "N39.0",
+      "Z87.440"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Michael Grant, MD",
+    "npi": "2704332594",
+    "practice": "Tri-Valley Primary Care",
+    "phone": "925-555-0171",
+    "fax": "925-555-0172"
+  },
+  "patient": {
+    "first_name": "Dolores",
+    "last_name": "Ramirez",
+    "dob": "1951-07-22",
+    "sex": "F",
+    "phone": "510-555-1437",
+    "address": "6722 Foothill Way",
+    "city": "Livermore",
+    "zip": "94550",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "ma_ppo",
+    "plan_name": "Pacific Gold Medicare (PPO)",
+    "member_id": "S071985968",
+    "mbi": "2WJ0-ET3-WW14",
+    "medi_cal_cin": null,
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "READY",
+    "reasons": []
+  }
+}

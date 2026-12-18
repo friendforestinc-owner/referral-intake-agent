@@ -1,0 +1,48 @@
+{
+  "packet_id": "P04",
+  "received_date": "2026-12-08",
+  "referral": {
+    "date": "2026-12-06",
+    "urgency": "routine",
+    "specialty": "Cardiology",
+    "reason": "Lower-extremity edema and shortness of breath on exertion; BNP elevated. Evaluate for heart failure.",
+    "icd10": [
+      "R60.0",
+      "R06.09"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Ahmed Rahman, MD",
+    "npi": "2628295448",
+    "practice": "Fremont Community Health Center",
+    "phone": "510-555-0118",
+    "fax": "510-555-0119"
+  },
+  "patient": {
+    "first_name": "Mei",
+    "last_name": "Zhao",
+    "dob": "1944-05-18",
+    "sex": "F",
+    "phone": "925-555-1265",
+    "address": "5898 Grand Ave",
+    "city": "Fremont",
+    "zip": "94538",
+    "preferred_language": "Chinese (Mandarin)"
+  },
+  "insurance": {
+    "coverage_type": "medi_medi",
+    "plan_name": "Bayside Medi-Medi Plan (HMO D-SNP)",
+    "member_id": "B411164818",
+    "mbi": "2UR7-QM4-XM92",
+    "medi_cal_cin": "73419184F",
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "NEEDS_AUTH",
+    "reasons": [
+      "AUTH_REQUIRED"
+    ]
+  }
+}

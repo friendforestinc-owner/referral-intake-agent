@@ -1,0 +1,315 @@
+{
+  "summary": {
+    "model": "gpt-5.4-mini",
+    "packets": 20,
+    "status_accuracy": 1.0,
+    "status_correct": 20,
+    "unsafe_misses": 0,
+    "finding_recall": 1.0,
+    "finding_precision": 1.0,
+    "field_accuracy": 0.9951338199513382,
+    "fields_scored": 411,
+    "field_accuracy_by_group": {
+      "Referral": 1.0,
+      "Provider": 1.0,
+      "Patient": 1.0,
+      "Insurance": 0.9591836734693877,
+      "Financial": 1.0
+    },
+    "median_seconds_per_packet": 3.17,
+    "tokens_total": {
+      "input": 85542,
+      "output": 6948
+    },
+    "queues_expected": {
+      "READY": 8,
+      "NEEDS_AUTH": 3,
+      "NEEDS_INFO": 6,
+      "COVERAGE_ASSIST": 2,
+      "HUMAN_REVIEW": 1
+    },
+    "queues_predicted": {
+      "READY": 8,
+      "NEEDS_AUTH": 3,
+      "NEEDS_INFO": 6,
+      "COVERAGE_ASSIST": 2,
+      "HUMAN_REVIEW": 1
+    }
+  },
+  "packets": [
+    {
+      "packet": "P01",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.9,
+      "tokens": {
+        "input": 6156,
+        "output": 299
+      }
+    },
+    {
+      "packet": "P02",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 4.05,
+      "tokens": {
+        "input": 3661,
+        "output": 321
+      }
+    },
+    {
+      "packet": "P03",
+      "expected": "NEEDS_AUTH",
+      "predicted": "NEEDS_AUTH",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 4.65,
+      "tokens": {
+        "input": 3932,
+        "output": 408
+      }
+    },
+    {
+      "packet": "P04",
+      "expected": "NEEDS_AUTH",
+      "predicted": "NEEDS_AUTH",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 5.32,
+      "tokens": {
+        "input": 6446,
+        "output": 426
+      }
+    },
+    {
+      "packet": "P05",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 2.96,
+      "tokens": {
+        "input": 3663,
+        "output": 318
+      }
+    },
+    {
+      "packet": "P06",
+      "expected": "NEEDS_AUTH",
+      "predicted": "NEEDS_AUTH",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.11,
+      "tokens": {
+        "input": 3943,
+        "output": 426
+      }
+    },
+    {
+      "packet": "P07",
+      "expected": "NEEDS_INFO",
+      "predicted": "NEEDS_INFO",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.12,
+      "tokens": {
+        "input": 3923,
+        "output": 415
+      }
+    },
+    {
+      "packet": "P08",
+      "expected": "NEEDS_INFO",
+      "predicted": "NEEDS_INFO",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.32,
+      "tokens": {
+        "input": 6443,
+        "output": 388
+      }
+    },
+    {
+      "packet": "P09",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 2.73,
+      "tokens": {
+        "input": 3662,
+        "output": 301
+      }
+    },
+    {
+      "packet": "P10",
+      "expected": "NEEDS_INFO",
+      "predicted": "NEEDS_INFO",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.1,
+      "tokens": {
+        "input": 3915,
+        "output": 346
+      }
+    },
+    {
+      "packet": "P11",
+      "expected": "NEEDS_INFO",
+      "predicted": "NEEDS_INFO",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 2.95,
+      "tokens": {
+        "input": 3919,
+        "output": 391
+      }
+    },
+    {
+      "packet": "P12",
+      "expected": "COVERAGE_ASSIST",
+      "predicted": "COVERAGE_ASSIST",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.09,
+      "tokens": {
+        "input": 3720,
+        "output": 313
+      }
+    },
+    {
+      "packet": "P13",
+      "expected": "COVERAGE_ASSIST",
+      "predicted": "COVERAGE_ASSIST",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.33,
+      "tokens": {
+        "input": 3726,
+        "output": 311
+      }
+    },
+    {
+      "packet": "P14",
+      "expected": "HUMAN_REVIEW",
+      "predicted": "HUMAN_REVIEW",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 2.22,
+      "tokens": {
+        "input": 3438,
+        "output": 256
+      }
+    },
+    {
+      "packet": "P15",
+      "expected": "NEEDS_INFO",
+      "predicted": "NEEDS_INFO",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 2.79,
+      "tokens": {
+        "input": 3929,
+        "output": 378
+      }
+    },
+    {
+      "packet": "P16",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.57,
+      "tokens": {
+        "input": 6159,
+        "output": 323
+      }
+    },
+    {
+      "packet": "P17",
+      "expected": "NEEDS_INFO",
+      "predicted": "NEEDS_INFO",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.22,
+      "tokens": {
+        "input": 3920,
+        "output": 393
+      }
+    },
+    {
+      "packet": "P18",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.24,
+      "tokens": {
+        "input": 3663,
+        "output": 299
+      }
+    },
+    {
+      "packet": "P19",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 2.98,
+      "tokens": {
+        "input": 3661,
+        "output": 305
+      }
+    },
+    {
+      "packet": "P20",
+      "expected": "READY",
+      "predicted": "READY",
+      "status_ok": true,
+      "extra_findings": [],
+      "missed_findings": [],
+      "seconds": 3.26,
+      "tokens": {
+        "input": 3663,
+        "output": 331
+      }
+    }
+  ],
+  "field_misses": [
+    {
+      "packet": "P02",
+      "field": "insurance.coverage_type",
+      "truth": "ma_ppo",
+      "model": "original_medicare"
+    },
+    {
+      "packet": "P20",
+      "field": "insurance.auth_number",
+      "truth": "BMM-5502817",
+      "model": "BMWM-5502817"
+    }
+  ]
+}

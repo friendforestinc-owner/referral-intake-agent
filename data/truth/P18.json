@@ -1,0 +1,45 @@
+{
+  "packet_id": "P18",
+  "received_date": "2026-12-16",
+  "referral": {
+    "date": "2026-12-15",
+    "urgency": "routine",
+    "specialty": "Podiatry",
+    "reason": "Plantar fasciitis, bilateral, 6 months, failed PT and orthotics.",
+    "icd10": [
+      "M72.2"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Teresa Vargas, MD",
+    "npi": "1783307790",
+    "practice": "Mission Street Medical Clinic",
+    "phone": "415-555-0126",
+    "fax": "415-555-0127"
+  },
+  "patient": {
+    "first_name": "Kevin",
+    "last_name": "Duarte",
+    "dob": "1990-05-12",
+    "sex": "M",
+    "phone": "925-555-1369",
+    "address": "7991 Grand Blvd",
+    "city": "Daly City",
+    "zip": "94014",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "commercial_ppo",
+    "plan_name": "Summit Commercial PPO",
+    "member_id": "B680125638",
+    "mbi": null,
+    "medi_cal_cin": null,
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "READY",
+    "reasons": []
+  }
+}

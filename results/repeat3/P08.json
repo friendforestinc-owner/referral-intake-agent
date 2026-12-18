@@ -1,0 +1,72 @@
+{
+  "packet_id": "P08",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "MBI_INVALID",
+      "message": "Medicare ID 3R32-OK6-AU75 is not a valid MBI format (MBIs never use S, L, O, I, B or Z).",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please confirm the patient's Medicare number. 3R32-OK6-AU75 is not a valid Medicare ID format; a copy of the Medicare card is ideal."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-09",
+      "urgency": "routine",
+      "specialty": "Urology",
+      "reason": "Rising PSA (4.1 -> 6.8 ng/mL over 12 months). Urology evaluation, consider biopsy.",
+      "icd10": [
+        "R97.20"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Michael Grant, MD",
+      "npi": "2704332594",
+      "practice": "Tri-Valley Primary Care",
+      "phone": "925-555-0171",
+      "fax": "925-555-0172"
+    },
+    "patient": {
+      "first_name": "George",
+      "last_name": "OKAFOR",
+      "dob": "1947-08-08",
+      "sex": "M",
+      "phone": "925-555-1994",
+      "address": "4334 Maple Ave",
+      "city": "Pleasanton",
+      "zip": "94566",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "3R32-OK6-AU75",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Insurance card copy matches the Medicare ID printed on the referral form."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Tri-Valley Primary Care (Dr. Michael Grant, MD): Regarding the Urology referral for George OKAFOR, DOB 1947-08-08, please review and reply with the following open item:\n\n1. Medicare ID 3R32-OK6-AU75 is not a valid MBI format (MBIs never use S, L, O, I, B or Z).\n\nPlease send all needed information in one reply.\n\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.57,
+    "rules": 0.0,
+    "draft": 1.25,
+    "total": 4.1
+  },
+  "tokens": {
+    "input": 6112,
+    "output": 375
+  },
+  "rule_notes": []
+}

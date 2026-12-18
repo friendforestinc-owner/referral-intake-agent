@@ -1,0 +1,72 @@
+{
+  "packet_id": "P11",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "MISSING_FIELD:patient.dob",
+      "message": "Missing patient date of birth.",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please send the patient date of birth."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-11",
+      "urgency": "routine",
+      "specialty": "Podiatry",
+      "reason": "Right great toe nail regrowth with pain; please evaluate.",
+      "icd10": [
+        "L60.0"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Ahmed Rahman, MD",
+      "npi": "2628295448",
+      "practice": "Fremont Community Health Center",
+      "phone": "510-555-0118",
+      "fax": "510-555-0119"
+    },
+    "patient": {
+      "first_name": "Wing",
+      "last_name": "CHAN",
+      "dob": null,
+      "sex": "M",
+      "phone": "510-555-1855",
+      "address": "9158 Foothill Way",
+      "city": "Union City",
+      "zip": "94587",
+      "preferred_language": "Chinese (Cantonese)"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "3UJ4-QG0-JC03",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "The form is bilingual; the referral reason was translated from Chinese and no other insurance identifiers were filled in."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Fremont Community Health Center (Dr. Ahmed Rahman, MD),\n\nRegarding the Podiatry referral for Wing CHAN, the following item is still needed:\n\n1. Missing patient date of birth.\n\nPlease send all requested information in one reply.\n\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 1.98,
+    "rules": 0.0154,
+    "draft": 1.02,
+    "total": 3.2
+  },
+  "tokens": {
+    "input": 3582,
+    "output": 332
+  },
+  "rule_notes": []
+}

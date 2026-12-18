@@ -1,0 +1,73 @@
+{
+  "packet_id": "P07",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "NPI_INVALID",
+      "message": "NPI 1783037790 fails the CMS check-digit test (likely a typo).",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please confirm the referring provider's NPI. The number on the referral (1783037790) does not pass the NPI check digit."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-09",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Palpitations and a 2/6 systolic murmur, new. Echo and cardiology consult requested.",
+      "icd10": [
+        "R00.2",
+        "R01.1"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Teresa Vargas, MD",
+      "npi": "1783037790",
+      "practice": "Mission Street Medical Clinic",
+      "phone": "415-555-0126",
+      "fax": "415-555-0127"
+    },
+    "patient": {
+      "first_name": "Eleanor",
+      "last_name": "PRICE",
+      "dob": "1950-01-27",
+      "sex": "F",
+      "phone": "925-555-1157",
+      "address": "7677 Mission Blvd",
+      "city": "San Francisco",
+      "zip": "94110",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "9EC8-E63-NP83",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Handwritten provider signature is present; no separate member ID, Medi-Cal CIN, or auth number is filled in."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Mission Street Medical Clinic — Dr. Teresa Vargas, MD\n\nRe: Cardiology referral for Eleanor PRICE, DOB 1950-01-27\n\nPlease review and reply with the following open item:\n1. NPI 1783037790 fails the CMS check-digit test (likely a typo).\n\nPlease send the corrected information in one reply.\n\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.46,
+    "rules": 0.0,
+    "draft": 1.18,
+    "total": 3.8
+  },
+  "tokens": {
+    "input": 3594,
+    "output": 361
+  },
+  "rule_notes": []
+}

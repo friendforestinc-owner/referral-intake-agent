@@ -1,0 +1,68 @@
+{
+  "packet_id": "P16",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-14",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Aortic stenosis, moderate on last echo (2025); now with exertional dyspnea. Repeat echo and consult.",
+      "icd10": [
+        "I35.0",
+        "R06.09"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Susan Park, MD",
+      "npi": "1956046209",
+      "practice": "Bayview Family Medicine",
+      "phone": "510-555-0142",
+      "fax": "510-555-0143"
+    },
+    "patient": {
+      "first_name": "Frances",
+      "last_name": "O'NEILL",
+      "dob": "1948-02-26",
+      "sex": "F",
+      "phone": "510-555-1017",
+      "address": "5974 Mowry St",
+      "city": "Alameda",
+      "zip": "94501",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "ma_hmo",
+      "plan_name": "Bayside Senior Advantage (HMO)",
+      "member_id": "G608606517",
+      "mbi": "4EX8-AQ4-YX75",
+      "medi_cal_cin": null,
+      "auth_number": "BSA-7731942"
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Insurance card copy matches the form for member ID and Medicare number."
+  },
+  "drafts": [
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "Hi Frances O'Neill, we received your Cardiology referral and will call within 2 business days to schedule. If helpful, you can reply with good times for us to call. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.46,
+    "rules": 0.001,
+    "draft": 0.93,
+    "total": 3.67
+  },
+  "tokens": {
+    "input": 6158,
+    "output": 325
+  }
+}

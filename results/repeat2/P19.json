@@ -1,0 +1,65 @@
+{
+  "packet_id": "P19",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-16",
+      "urgency": "urgent",
+      "specialty": "Cardiology",
+      "reason": "URGENT: new LBBB on ECG with exertional chest pain. Please see within 1 week.",
+      "icd10": [
+        "I44.7",
+        "R07.9"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Michael Grant, MD",
+      "npi": "2704332594",
+      "practice": "Tri-Valley Primary Care",
+      "phone": "925-555-0171",
+      "fax": "925-555-0172"
+    },
+    "patient": {
+      "first_name": "Ruth",
+      "last_name": "FELDMAN",
+      "dob": "1943-09-04",
+      "sex": "F",
+      "phone": "510-555-1416",
+      "address": "1257 Center St",
+      "city": "Pleasanton",
+      "zip": "94588",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "9YK3-E77-QU69",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Referral date appears twice and matches; no member ID, Medi-Cal CIN, or auth number is filled in."
+  },
+  "draft": {
+    "kind": "sms_to_patient",
+    "language": "English",
+    "text": "Hi Ruth FELDMAN, we received your Cardiology referral and will call within 1 business day to schedule. You can reply with good times to reach you. Intake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.25,
+    "rules": 0.0,
+    "draft": 0.97,
+    "total": 3.41
+  },
+  "tokens": {
+    "input": 3562,
+    "output": 326
+  },
+  "rule_notes": []
+}

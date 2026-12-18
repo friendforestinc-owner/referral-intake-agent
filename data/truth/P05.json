@@ -1,0 +1,46 @@
+{
+  "packet_id": "P05",
+  "received_date": "2026-12-09",
+  "referral": {
+    "date": "2026-12-08",
+    "urgency": "routine",
+    "specialty": "Podiatry",
+    "reason": "Type 2 diabetic with peripheral neuropathy and a non-healing callus on the right plantar forefoot. Diabetic foot care.",
+    "icd10": [
+      "E11.42",
+      "L84"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Susan Park, MD",
+    "npi": "1956046209",
+    "practice": "Bayview Family Medicine",
+    "phone": "510-555-0142",
+    "fax": "510-555-0143"
+  },
+  "patient": {
+    "first_name": "Andre",
+    "last_name": "Thompson",
+    "dob": "1968-09-30",
+    "sex": "M",
+    "phone": "415-555-1385",
+    "address": "5537 Mission Blvd",
+    "city": "Oakland",
+    "zip": "94607",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "medi_cal_mc",
+    "plan_name": "Alameda Community Health Plan (Medi-Cal)",
+    "member_id": null,
+    "mbi": null,
+    "medi_cal_cin": "05616662W",
+    "auth_number": "ACH-2026-118457"
+  },
+  "household": null,
+  "expected": {
+    "status": "READY",
+    "reasons": []
+  }
+}

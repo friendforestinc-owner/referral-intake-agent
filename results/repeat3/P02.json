@@ -1,0 +1,67 @@
+{
+  "packet_id": "P02",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-03",
+      "urgency": "routine",
+      "specialty": "Urology",
+      "reason": "Recurrent UTIs (4 in past 12 months) despite prophylaxis. Request urology consult.",
+      "icd10": [
+        "N39.0",
+        "Z87.440"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Michael Grant, MD",
+      "npi": "2704332594",
+      "practice": "Tri-Valley Primary Care",
+      "phone": "925-555-0171",
+      "fax": "925-555-0172"
+    },
+    "patient": {
+      "first_name": "Dolores",
+      "last_name": "RAMIREZ",
+      "dob": "1951-07-22",
+      "sex": "F",
+      "phone": "510-555-1437",
+      "address": "6722 Foothill Way",
+      "city": "Livermore",
+      "zip": "94550",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Pacific Gold Medicare (PPO)",
+      "member_id": "S071985968",
+      "mbi": "2WJ0-ET3-WW14",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Fax header shows 12/07/2026 transmission date, while the form referral date is 12/03/2026."
+  },
+  "draft": {
+    "kind": "sms_to_patient",
+    "language": "English",
+    "text": "Hi Dolores Ramirez, we received your Urology referral and will call you within 2 business days to schedule. If helpful, you can reply with good times to reach you. Intake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.55,
+    "rules": 0.0,
+    "draft": 0.78,
+    "total": 3.57
+  },
+  "tokens": {
+    "input": 3562,
+    "output": 338
+  },
+  "rule_notes": [
+    "Coverage type corrected from original_medicare to ma_ppo: the printed plan name 'Pacific Gold Medicare (PPO)' says otherwise."
+  ]
+}

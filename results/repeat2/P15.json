@@ -1,0 +1,73 @@
+{
+  "packet_id": "P15",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "REFERRAL_STALE",
+      "message": "Referral dated 2026-08-20 is 117 days old (limit 90); ask for a current referral.",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please send a current referral. The one we received is dated 2026-08-20, more than 90 days ago."
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-08-20",
+      "urgency": "routine",
+      "specialty": "Urology",
+      "reason": "Urology evaluation for microscopic hematuria on two urinalyses; requesting cystoscopy evaluation.",
+      "icd10": [
+        "R31.29",
+        "Z87.891"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Michael Grant, MD",
+      "npi": "2704332594",
+      "practice": "Tri-Valley Primary Care",
+      "phone": "925-555-0171",
+      "fax": "925-555-0172"
+    },
+    "patient": {
+      "first_name": "Barbara",
+      "last_name": "Novak",
+      "dob": "1952-12-01",
+      "sex": "F",
+      "phone": "415-555-1451",
+      "address": "6510 Oak Ave",
+      "city": "Dublin",
+      "zip": "94568",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "9J87-E75-PF05",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Faxed referral letter includes a handwritten signature and a Medicare ID printed in the text."
+  },
+  "draft": {
+    "kind": "fax_to_referring_office",
+    "language": "English",
+    "text": "Tri-Valley Primary Care (Dr. Michael Grant, MD): Regarding Barbara Novak, DOB 1952-12-01, please see open item below and reply with the requested document in one fax:\n\n1. Referral dated 2026-08-20 is 117 days old (limit 90); please send a current referral.\n\nIntake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.52,
+    "rules": 0.001,
+    "draft": 1.48,
+    "total": 4.17
+  },
+  "tokens": {
+    "input": 3602,
+    "output": 351
+  },
+  "rule_notes": []
+}

@@ -1,0 +1,68 @@
+{
+  "packet_id": "P09",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-10",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Cardiology evaluation for uncontrolled hypertension on three agents and family history of early CAD; cardiology input on management",
+      "icd10": [
+        "I10",
+        "Z82.49"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Teresa Vargas",
+      "npi": "1783307790",
+      "practice": "Mission Street Medical Clinic",
+      "phone": "415-555-0126",
+      "fax": "415-555-0127"
+    },
+    "patient": {
+      "first_name": "Priya",
+      "last_name": "Natarajan",
+      "dob": "1971-04-03",
+      "sex": "F",
+      "phone": "415-555-1857",
+      "address": "3496 Center Blvd",
+      "city": "San Francisco",
+      "zip": "94117",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "covered_ca",
+      "plan_name": "Golden State Health Silver 73 (PPO)",
+      "member_id": "G130455176",
+      "mbi": null,
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "The letter is a referral on clinic letterhead with a handwritten signature and no separate authorization number."
+  },
+  "drafts": [
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "Hi Priya Natarajan, we received your referral and will call within 2 business days to schedule. If helpful, reply with good times for us to call you. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.02,
+    "rules": 0.0,
+    "draft": 0.74,
+    "total": 2.9
+  },
+  "tokens": {
+    "input": 3662,
+    "output": 303
+  }
+}

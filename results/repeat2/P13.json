@@ -1,0 +1,75 @@
+{
+  "packet_id": "P13",
+  "model": "gpt-5.4-mini",
+  "queue": "COVERAGE_ASSIST",
+  "queue_label": "Coverage assistance",
+  "findings": [
+    {
+      "code": "COVERAGE_SCREEN_COVERED_CA",
+      "message": "Self-pay. ~202% FPL: likely eligible for a Covered California premium tax credit (2027 expected contribution about 6.78-8.66% of income). Open enrollment for 2027 runs through Jan 31.",
+      "owner": "enrollment specialist",
+      "queue": "COVERAGE_ASSIST",
+      "ask": null
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-12",
+      "urgency": "routine",
+      "specialty": "Urology",
+      "reason": "Kidney stone on CT, 7 mm left ureteral stone, intermittent flank pain. Follow-up with urology.",
+      "icd10": [
+        "N20.1"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Ahmed Rahman, MD",
+      "npi": "2628295448",
+      "practice": "Fremont Community Health Center",
+      "phone": "510-555-0118",
+      "fax": "510-555-0119"
+    },
+    "patient": {
+      "first_name": "Ana",
+      "last_name": "GUTIERREZ",
+      "dob": "1982-10-21",
+      "sex": "F",
+      "phone": "415-555-1383",
+      "address": "4140 Center Way",
+      "city": "Newark",
+      "zip": "94560",
+      "preferred_language": "Spanish"
+    },
+    "insurance": {
+      "coverage_type": "uninsured",
+      "plan_name": "None / self-pay",
+      "member_id": null,
+      "mbi": null,
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": {
+      "size": 3,
+      "monthly_income": 4600
+    },
+    "low_confidence_fields": [],
+    "notes": "Faxed referral is a Spanish-language form; household financial screening was completed."
+  },
+  "draft": {
+    "kind": "sms_to_patient",
+    "language": "Spanish",
+    "text": "Hola Ana GUTIERREZ, recibimos su referido al especialista. No tenemos seguro registrado. Podemos ofrecerle una llamada gratuita con nuestra especialista en inscripción para revisar opciones de cobertura antes de su visita. Responda para agendarla. Intake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.66,
+    "rules": 0.001,
+    "draft": 1.12,
+    "total": 3.99
+  },
+  "tokens": {
+    "input": 3627,
+    "output": 330
+  },
+  "rule_notes": []
+}

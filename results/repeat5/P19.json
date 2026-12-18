@@ -1,0 +1,68 @@
+{
+  "packet_id": "P19",
+  "model": "gpt-5.4-mini",
+  "queue": "READY",
+  "queue_label": "Ready to schedule",
+  "findings": [],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-16",
+      "urgency": "urgent",
+      "specialty": "Cardiology",
+      "reason": "Urgent: new LBBB on ECG with exertional chest pain. Please see within 1 week.",
+      "icd10": [
+        "I44.7",
+        "R07.9"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Michael Grant, MD",
+      "npi": "2704332594",
+      "practice": "Tri-Valley Primary Care",
+      "phone": "925-555-0171",
+      "fax": "925-555-0172"
+    },
+    "patient": {
+      "first_name": "Ruth",
+      "last_name": "FELDMAN",
+      "dob": "1943-09-04",
+      "sex": "F",
+      "phone": "510-555-1416",
+      "address": "1257 Center St",
+      "city": "Pleasanton",
+      "zip": "94588",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "9YK3-E77-QU69",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Form is marked synthetic demo data."
+  },
+  "drafts": [
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "Hi Ruth Feldman, we received the Cardiology referral and will call within 1 business day to schedule. If you’d like, reply with good times for us to call. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.27,
+    "rules": 0.0,
+    "draft": 0.69,
+    "total": 3.13
+  },
+  "tokens": {
+    "input": 3660,
+    "output": 303
+  }
+}

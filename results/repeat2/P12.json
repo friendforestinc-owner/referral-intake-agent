@@ -1,0 +1,76 @@
+{
+  "packet_id": "P12",
+  "model": "gpt-5.4-mini",
+  "queue": "COVERAGE_ASSIST",
+  "queue_label": "Coverage assistance",
+  "findings": [
+    {
+      "code": "COVERAGE_SCREEN_MEDI_CAL",
+      "message": "Self-pay. Household of 1 at $1,450/month (~109% FPL) is at or under the Medi-Cal adult limit of $1,836/month. Offer Medi-Cal application help before the visit.",
+      "owner": "enrollment specialist",
+      "queue": "COVERAGE_ASSIST",
+      "ask": null
+    }
+  ],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-12",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Syncope episode at work, no prior cardiac history. ECG shows first-degree AV block.",
+      "icd10": [
+        "R55",
+        "I44.0"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Susan Park, MD",
+      "npi": "1956046209",
+      "practice": "Bayview Family Medicine",
+      "phone": "510-555-0142",
+      "fax": "510-555-0143"
+    },
+    "patient": {
+      "first_name": "Luis",
+      "last_name": "MORALES",
+      "dob": "1975-06-09",
+      "sex": "M",
+      "phone": "415-555-1022",
+      "address": "4330 Grand Ave",
+      "city": "Oakland",
+      "zip": "94601",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "uninsured",
+      "plan_name": "None / self-pay",
+      "member_id": null,
+      "mbi": null,
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": {
+      "size": 1,
+      "monthly_income": 1450
+    },
+    "low_confidence_fields": [],
+    "notes": "Handwritten diagnosis codes and signature are present; the form is marked self-pay with no insurance identifiers filled in."
+  },
+  "draft": {
+    "kind": "sms_to_patient",
+    "language": "English",
+    "text": "Hi Luis MORALES, we received your specialist referral. We do not have insurance on file. We can offer a free call with our enrollment specialist to review coverage options and help with a Medi-Cal application before your visit. Please reply or call us to schedule. Intake team, Diablo Valley Specialty Group, fax 925-555-0100"
+  },
+  "timing_s": {
+    "extract": 2.44,
+    "rules": 0.0,
+    "draft": 1.11,
+    "total": 3.73
+  },
+  "tokens": {
+    "input": 3621,
+    "output": 332
+  },
+  "rule_notes": []
+}

@@ -1,0 +1,7 @@
+{
+  "model": "gpt-5.4-mini",
+  "packets": 20,
+  "wall_clock_s": 26.2,
+  "workers": 4,
+  "run_at": "2026-12-17 21:16"
+}

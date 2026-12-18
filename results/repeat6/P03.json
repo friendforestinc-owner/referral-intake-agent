@@ -1,0 +1,81 @@
+{
+  "packet_id": "P03",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_AUTH",
+  "queue_label": "Get authorization",
+  "findings": [
+    {
+      "code": "AUTH_REQUIRED",
+      "message": "Bayside Senior Advantage (HMO) requires a referral/authorization before the specialist visit; none attached. Request it from the plan or PCP before scheduling.",
+      "owner": "auth coordinator",
+      "queue": "NEEDS_AUTH",
+      "ask": "Bayside Senior Advantage (HMO) requires a referral/authorization for this specialist visit. Please submit it to the plan and fax us the authorization number."
+    }
+  ],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-05",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Cardiology evaluation: new-onset atrial fibrillation found on routine visit; rate controlled on metoprolol; needs cardiology evaluation and anticoagulation plan.",
+      "icd10": [
+        "I48.91"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Linda Chou, DO",
+      "npi": "1736584842",
+      "practice": "East Bay Internal Medicine",
+      "phone": "510-555-0164",
+      "fax": "510-555-0165"
+    },
+    "patient": {
+      "first_name": "Harold",
+      "last_name": "Bennett",
+      "dob": "1946-11-02",
+      "sex": "M",
+      "phone": "415-555-1967",
+      "address": "9203 Foothill Way",
+      "city": "Hayward",
+      "zip": "94541",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "ma_hmo",
+      "plan_name": "Bayside Senior Advantage (HMO)",
+      "member_id": "S319009200",
+      "mbi": "8PU3-WC2-UK11",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Referral letter includes a handwritten provider signature and lists Medicare ID 8PU3-WC2-UK11 with member ID S319009200."
+  },
+  "drafts": [
+    {
+      "kind": "fax_to_referring_office",
+      "language": "English",
+      "text": "TO: East Bay Internal Medicine, Dr. Linda Chou, DO | fax 510-555-0165\nRE: Cardiology referral for Harold Bennett, DOB 1946-11-02\n\nWe need the following before we can schedule this patient:\n\n1. Bayside Senior Advantage (HMO) requires a referral/authorization for this specialist visit. Please submit it to the plan and fax us the authorization number.\n\nPlease send everything in one reply. Thank you.\n\nIntake team, Diablo Valley Specialty Group | fax 925-555-0100",
+      "source": "template"
+    },
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "Harold Bennett, we received your Cardiology referral. We’re getting your health plan’s approval and will call to schedule as soon as that’s done. No action needed from you. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.97,
+    "rules": 0.0,
+    "draft": 1.17,
+    "total": 4.41
+  },
+  "tokens": {
+    "input": 3667,
+    "output": 338
+  }
+}

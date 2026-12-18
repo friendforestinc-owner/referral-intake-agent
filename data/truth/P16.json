@@ -1,0 +1,46 @@
+{
+  "packet_id": "P16",
+  "received_date": "2026-12-15",
+  "referral": {
+    "date": "2026-12-14",
+    "urgency": "routine",
+    "specialty": "Cardiology",
+    "reason": "Aortic stenosis, moderate on last echo (2025); now with exertional dyspnea. Repeat echo and consult.",
+    "icd10": [
+      "I35.0",
+      "R06.09"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Susan Park, MD",
+    "npi": "1956046209",
+    "practice": "Bayview Family Medicine",
+    "phone": "510-555-0142",
+    "fax": "510-555-0143"
+  },
+  "patient": {
+    "first_name": "Frances",
+    "last_name": "O'Neill",
+    "dob": "1948-02-26",
+    "sex": "F",
+    "phone": "510-555-1017",
+    "address": "5974 Mowry St",
+    "city": "Alameda",
+    "zip": "94501",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "ma_hmo",
+    "plan_name": "Bayside Senior Advantage (HMO)",
+    "member_id": "G608606517",
+    "mbi": "4EX8-AQ4-YX75",
+    "medi_cal_cin": null,
+    "auth_number": "BSA-7731942"
+  },
+  "household": null,
+  "expected": {
+    "status": "READY",
+    "reasons": []
+  }
+}

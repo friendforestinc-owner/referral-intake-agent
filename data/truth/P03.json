@@ -1,0 +1,47 @@
+{
+  "packet_id": "P03",
+  "received_date": "2026-12-08",
+  "referral": {
+    "date": "2026-12-05",
+    "urgency": "routine",
+    "specialty": "Cardiology",
+    "reason": "new-onset atrial fibrillation found on routine visit, rate controlled on metoprolol; needs cardiology evaluation and anticoagulation plan",
+    "icd10": [
+      "I48.91"
+    ],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Linda Chou, DO",
+    "npi": "1736584842",
+    "practice": "East Bay Internal Medicine",
+    "phone": "510-555-0164",
+    "fax": "510-555-0165"
+  },
+  "patient": {
+    "first_name": "Harold",
+    "last_name": "Bennett",
+    "dob": "1946-11-02",
+    "sex": "M",
+    "phone": "415-555-1967",
+    "address": "9203 Foothill Way",
+    "city": "Hayward",
+    "zip": "94541",
+    "preferred_language": "English"
+  },
+  "insurance": {
+    "coverage_type": "ma_hmo",
+    "plan_name": "Bayside Senior Advantage (HMO)",
+    "member_id": "S319009200",
+    "mbi": "8PU3-WC2-UK11",
+    "medi_cal_cin": null,
+    "auth_number": null
+  },
+  "household": null,
+  "expected": {
+    "status": "NEEDS_AUTH",
+    "reasons": [
+      "AUTH_REQUIRED"
+    ]
+  }
+}

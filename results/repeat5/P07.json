@@ -1,0 +1,82 @@
+{
+  "packet_id": "P07",
+  "model": "gpt-5.4-mini",
+  "queue": "NEEDS_INFO",
+  "queue_label": "Request missing info",
+  "findings": [
+    {
+      "code": "NPI_INVALID",
+      "message": "NPI 1783037790 fails the CMS check-digit test (likely a typo).",
+      "owner": "referring office",
+      "queue": "NEEDS_INFO",
+      "ask": "Please confirm the referring provider's NPI. The number on the referral (1783037790) does not pass the NPI check digit."
+    }
+  ],
+  "rule_notes": [],
+  "extracted": {
+    "referral": {
+      "date": "2026-12-09",
+      "urgency": "routine",
+      "specialty": "Cardiology",
+      "reason": "Palpitations and a 2/6 systolic murmur, new. Echo and cardiology consult requested.",
+      "icd10": [
+        "R00.2",
+        "R01.1"
+      ],
+      "signature_present": true
+    },
+    "referring_provider": {
+      "name": "Dr. Teresa Vargas, MD",
+      "npi": "1783037790",
+      "practice": "Mission Street Medical Clinic",
+      "phone": "415-555-0126",
+      "fax": "415-555-0127"
+    },
+    "patient": {
+      "first_name": "Eleanor",
+      "last_name": "PRICE",
+      "dob": "1950-01-27",
+      "sex": "F",
+      "phone": "925-555-1157",
+      "address": "7677 Mission Blvd",
+      "city": "San Francisco",
+      "zip": "94110",
+      "preferred_language": "English"
+    },
+    "insurance": {
+      "coverage_type": "original_medicare",
+      "plan_name": "Original Medicare (Part A & B)",
+      "member_id": null,
+      "mbi": "9EC8-E63-NP83",
+      "medi_cal_cin": null,
+      "auth_number": null
+    },
+    "household": null,
+    "low_confidence_fields": [],
+    "notes": "Handwritten provider signature is present; the form shows the referral date as 12/09/2026 in two places."
+  },
+  "drafts": [
+    {
+      "kind": "fax_to_referring_office",
+      "language": "English",
+      "text": "TO: Mission Street Medical Clinic, Dr. Teresa Vargas, MD | fax 415-555-0127\nRE: Cardiology referral for Eleanor Price, DOB 1950-01-27\n\nWe need the following before we can schedule this patient:\n\n1. Please confirm the referring provider's NPI. The number on the referral (1783037790) does not pass the NPI check digit.\n\nPlease send everything in one reply. Thank you.\n\nIntake team, Diablo Valley Specialty Group | fax 925-555-0100",
+      "source": "template"
+    },
+    {
+      "kind": "sms_to_patient",
+      "language": "English",
+      "text": "Eleanor Price, we received your Cardiology referral. We asked your doctor’s office for a few details, and we’ll call to schedule as soon as that’s done. No action needed from you. - Diablo Valley Specialty Group",
+      "source": "model"
+    }
+  ],
+  "timing_s": {
+    "extract": 2.0,
+    "rules": 0.0,
+    "draft": 0.97,
+    "total": 3.12
+  },
+  "tokens": {
+    "input": 3668,
+    "output": 323
+  }
+}

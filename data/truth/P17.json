@@ -1,0 +1,45 @@
+{
+  "packet_id": "P17",
+  "received_date": "2026-12-16",
+  "referral": {
+    "date": "2026-12-15",
+    "urgency": "routine",
+    "specialty": "ENT",
+    "reason": "Hoarseness for 6 weeks, former smoker. Laryngoscopy evaluation.",
+    "icd10": [],
+    "signature_present": true
+  },
+  "referring_provider": {
+    "name": "Dr. Ahmed Rahman, MD",
+    "npi": "2628295448",
+    "practice": "Fremont Community Health Center",
+    "phone": "510-555-0118",
+    "fax": "510-555-0119"
+  },
+  "patient": {
+    "first_name": "Jian",
+    "last_name": "Liu",
+    "dob": "1958-07-07",
+    "sex": "M",
+    "phone": "510-555-1410",
+    "address": "8242 Foothill Blvd",
+    "city": "Fremont",
+    "zip": "94539",
+    "preferred_language": "Chinese (Mandarin)"
+  },
+  "insurance": {
+    "coverage_type": "medi_cal_mc",
+    "plan_name": "Alameda Community Health Plan (Medi-Cal)",
+    "member_id": null,
+    "mbi": null,
+    "medi_cal_cin": "06120734J",
+    "auth_number": "ACH-2026-120933"
+  },
+  "household": null,
+  "expected": {
+    "status": "NEEDS_INFO",
+    "reasons": [
+      "MISSING_FIELD:icd10"
+    ]
+  }
+}
