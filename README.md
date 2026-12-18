@@ -1,5 +1,7 @@
 # Referral & Eligibility Intake Agent
 
+**[Live dashboard](https://friendforestinc-owner.github.io/referral-intake-agent/)**: click any card to see the fax, the extracted fields, the findings and the drafted messages.
+
 **A first-pass intake agent for a specialty clinic's front office.** Faxed referrals come in; the agent reads them,
 checks every identifier and insurance rule, routes each packet to the right work queue, and drafts the one message
 that moves it forward. Staff approve every message before it is sent.
